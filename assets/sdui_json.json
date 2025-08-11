@@ -1,0 +1,14 @@
+[
+  {
+    "id": "tiger_widget",
+    "image_url": "https://images.unsplash.com/photo-1605092676920-8ac5ae40c7c8",
+    "title": "Tiger",
+    "description": "A beautiful Tiger"
+  },
+  {
+    "id": "rhino_widget",
+    "image_url": "https://images.unsplash.com/photo-1430026996702-608b84ce9281",
+    "title": "Rhino",
+    "description": "A beautiful Rhino"
+  }
+]
